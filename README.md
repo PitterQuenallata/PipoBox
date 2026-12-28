@@ -84,3 +84,7 @@ a ediciones manuales, los tramos suaves a respiraciones y el silencio automátic
 Estado: la app abre, reproduce y aplica las herramientas con el motor, alinea tiempos, busca respiraciones,
 exporta a WAV (⌘E) y guarda sesiones `.pipobox` (⌘S; abrir con ⌘⇧O). La sesión solo apunta a los audios: no los copia ni los toca.
 Con una carpeta de audios: `swift run -c release PipoBox --sesion <carpeta>` (muda, solo lee; con `--exportar <otra>` prueba exportar y borra lo que creó).
+
+## Licencia
+
+PipoBox se publica bajo la [GNU AGPL v3](LICENSE). El motor usa [JUCE](https://juce.com), también bajo AGPL v3.

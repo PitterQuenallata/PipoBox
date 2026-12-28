@@ -1,0 +1,6 @@
+// La API C del motor, directo desde su cabecera (sin copiarla).
+module CPipoBox {
+    header "../../../../engine/include/pipobox.h"
+    link "PipoBoxEngine"
+    export *
+}

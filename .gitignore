@@ -1,0 +1,7 @@
+.build/
+build/
+bin/
+obj/
+.DS_Store
+.sdk/
+build-win/
